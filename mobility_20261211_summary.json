@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "category": "mobility",
+  "article_count": 96,
+  "source_count": 14,
+  "matched_count": 96,
+  "top_entities": [
+    {
+      "name": "Manufacturer",
+      "count": 60
+    },
+    {
+      "name": "VehicleType",
+      "count": 56
+    },
+    {
+      "name": "EVModel",
+      "count": 39
+    },
+    {
+      "name": "ChargingInfra",
+      "count": 20
+    },
+    {
+      "name": "Service",
+      "count": 14
+    },
+    {
+      "name": "Regulation",
+      "count": 9
+    }
+  ],
+  "sources": {
+    "환경부 전기차 충전소": 1,
+    "Automotive News": 19,
+    "Electrek": 16,
+    "Out of Spec Reviews": 2,
+    "electrive": 9,
+    "Automotive World": 8,
+    "Charged EVs": 6,
+    "Smart Cities Dive": 2,
+    "Just Auto": 5,
+    "InsideEVs": 6,
+    "전자신문 모빌리티": 14,
+    "The Driven": 3,
+    "CleanTechnica": 4,
+    "CityBikes Seoul": 1
+  },
+  "generated_at": "2026-12-10T20:26:17.563490+00:00"
+}
